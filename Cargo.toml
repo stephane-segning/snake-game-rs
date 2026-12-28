@@ -1,0 +1,16 @@
+[package]
+name = "snake"
+version = "0.1.0"
+edition = "2021"
+description = "A terminal Snake game written in Rust, with no external dependencies."
+license = "MIT"
+
+[[bin]]
+name = "snake"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+strip = true
